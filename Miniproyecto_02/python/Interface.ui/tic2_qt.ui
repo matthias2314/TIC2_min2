@@ -1,0 +1,1037 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1322</width>
+    <height>945</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="background">
+    <property name="geometry">
+     <rect>
+      <x>-4</x>
+      <y>-8</y>
+      <width>1331</width>
+      <height>941</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>../../Downloads/Background2 (1).png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="team1">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>60</y>
+      <width>121</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>pokemon/hada/sylveon.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="progressBar_2">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>503</y>
+      <width>241</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+
+    border: 2px solid #1f2d25;
+
+    border-radius: 7px;
+
+    background-color: #d8d8d8;
+
+}
+
+QProgressBar::chunk {
+
+    background-color: #5ccb5f;
+
+    border-radius: 5px;
+
+}</string>
+    </property>
+    <property name="value">
+     <number>100</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+    <property name="format">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>130</x>
+      <y>500</y>
+      <width>31</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 14pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>HP</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="hp_pokemonActivo">
+    <property name="geometry">
+     <rect>
+      <x>430</x>
+      <y>500</y>
+      <width>71</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 14pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>120/120</string>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="progressBar_3">
+    <property name="geometry">
+     <rect>
+      <x>860</x>
+      <y>503</y>
+      <width>241</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+
+    border: 2px solid #1f2d25;
+
+    border-radius: 7px;
+
+    background-color: #d8d8d8;
+
+}
+
+QProgressBar::chunk {
+
+    background-color: #5ccb5f;
+
+    border-radius: 5px;
+
+}</string>
+    </property>
+    <property name="value">
+     <number>100</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+    <property name="format">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_6">
+    <property name="geometry">
+     <rect>
+      <x>820</x>
+      <y>500</y>
+      <width>31</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 14pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>HP</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="hp_dummy">
+    <property name="geometry">
+     <rect>
+      <x>1120</x>
+      <y>500</y>
+      <width>71</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 14pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>120/120</string>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="hpBar_pok1">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>150</y>
+      <width>41</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+
+    border: 2px solid #1f2d25;
+
+    border-radius: 7px;
+
+    background-color: #d8d8d8;
+
+}
+
+QProgressBar::chunk {
+
+    background-color: #39d13b;
+
+    border-radius: 5px;
+
+}</string>
+    </property>
+    <property name="value">
+     <number>100</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+    <property name="format">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="hp_pokemon1">
+    <property name="geometry">
+     <rect>
+      <x>90</x>
+      <y>150</y>
+      <width>51</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 10pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>120/120</string>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="hpBar_pok2">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>150</y>
+      <width>41</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+
+    border: 2px solid #1f2d25;
+
+    border-radius: 7px;
+
+    background-color: #d8d8d8;
+
+}
+
+QProgressBar::chunk {
+
+    background-color: #39d13b;
+
+    border-radius: 5px;
+
+}</string>
+    </property>
+    <property name="value">
+     <number>100</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+    <property name="format">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="hp_pokemon2">
+    <property name="geometry">
+     <rect>
+      <x>220</x>
+      <y>150</y>
+      <width>51</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 10pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>120/120</string>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="hpBar_pok3">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>150</y>
+      <width>41</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+
+    border: 2px solid #1f2d25;
+
+    border-radius: 7px;
+
+    background-color: #d8d8d8;
+
+}
+
+QProgressBar::chunk {
+
+    background-color: #39d13b;
+
+    border-radius: 5px;
+
+}</string>
+    </property>
+    <property name="value">
+     <number>100</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+    <property name="format">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="hp_pokemon3">
+    <property name="geometry">
+     <rect>
+      <x>340</x>
+      <y>150</y>
+      <width>51</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 10pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>120/120</string>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="hpBar_pok4">
+    <property name="geometry">
+     <rect>
+      <x>410</x>
+      <y>150</y>
+      <width>41</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+
+    border: 2px solid #1f2d25;
+
+    border-radius: 7px;
+
+    background-color: #d8d8d8;
+
+}
+
+QProgressBar::chunk {
+
+    background-color: #39d13b;
+
+    border-radius: 5px;
+
+}</string>
+    </property>
+    <property name="value">
+     <number>100</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+    <property name="format">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="hp_pokemon4">
+    <property name="geometry">
+     <rect>
+      <x>460</x>
+      <y>150</y>
+      <width>51</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 10pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>120/120</string>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="hpBar_pok5">
+    <property name="geometry">
+     <rect>
+      <x>540</x>
+      <y>150</y>
+      <width>41</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+
+    border: 2px solid #1f2d25;
+
+    border-radius: 7px;
+
+    background-color: #d8d8d8;
+
+}
+
+QProgressBar::chunk {
+
+    background-color: #39d13b;
+
+    border-radius: 5px;
+
+}</string>
+    </property>
+    <property name="value">
+     <number>100</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+    <property name="format">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="hp_pokemon5">
+    <property name="geometry">
+     <rect>
+      <x>590</x>
+      <y>150</y>
+      <width>51</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 10pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>120/120</string>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="hpBar_pok6">
+    <property name="geometry">
+     <rect>
+      <x>660</x>
+      <y>150</y>
+      <width>41</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QProgressBar {
+
+    border: 2px solid #1f2d25;
+
+    border-radius: 7px;
+
+    background-color: #d8d8d8;
+
+}
+
+QProgressBar::chunk {
+
+    background-color: #39d13b;
+
+    border-radius: 5px;
+
+}</string>
+    </property>
+    <property name="value">
+     <number>100</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+    <property name="format">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="hp_pokemon6">
+    <property name="geometry">
+     <rect>
+      <x>710</x>
+      <y>150</y>
+      <width>51</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 10pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>120/120</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="team2">
+    <property name="geometry">
+     <rect>
+      <x>160</x>
+      <y>60</y>
+      <width>111</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>pokemon/hada/clefable.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="team3">
+    <property name="geometry">
+     <rect>
+      <x>280</x>
+      <y>60</y>
+      <width>111</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>pokemon/hada/gardevoir.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="team4">
+    <property name="geometry">
+     <rect>
+      <x>410</x>
+      <y>60</y>
+      <width>111</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>pokemon/hada/togekiss.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="team5">
+    <property name="geometry">
+     <rect>
+      <x>530</x>
+      <y>60</y>
+      <width>111</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>pokemon/hada/grandbull.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="team6">
+    <property name="geometry">
+     <rect>
+      <x>650</x>
+      <y>60</y>
+      <width>111</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>pokemon/hada/tinkaton.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="PokemonActivo">
+    <property name="geometry">
+     <rect>
+      <x>170</x>
+      <y>260</y>
+      <width>291</width>
+      <height>271</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>pokemon/hada/gardevoir.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="PokemonActivo_name">
+    <property name="geometry">
+     <rect>
+      <x>120</x>
+      <y>280</y>
+      <width>161</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 14pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>Gardevoir</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_15">
+    <property name="geometry">
+     <rect>
+      <x>120</x>
+      <y>310</y>
+      <width>161</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 12pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>Niv 50</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="Dummy">
+    <property name="geometry">
+     <rect>
+      <x>890</x>
+      <y>260</y>
+      <width>291</width>
+      <height>271</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>pokemon/lucha/Infernape.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="Dummy_name">
+    <property name="geometry">
+     <rect>
+      <x>810</x>
+      <y>280</y>
+      <width>161</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 14pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>Infernape</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_17">
+    <property name="geometry">
+     <rect>
+      <x>810</x>
+      <y>310</y>
+      <width>161</width>
+      <height>21</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">font: 75 12pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>Niv 50</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="Ataque1">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>670</y>
+      <width>321</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #f7b6d2;
+    border: 3px solid #d97ca8;
+    border-radius: 12px;
+
+    color: #4a2140;
+    font-size: 18px;
+    font-weight: bold;
+
+    padding-left: 15px;
+    text-align: left;
+}
+
+QPushButton:hover {
+    background-color: #ffc7df;
+}
+
+QPushButton:pressed {
+    background-color: #e89cbc;
+}
+
+font: 75 14pt &quot;MS Shell Dlg 2&quot;;</string>
+    </property>
+    <property name="text">
+     <string>Brillo mágico                           30</string>
+    </property>
+    <property name="autoExclusive">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="Ataque2">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>730</y>
+      <width>321</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #f7b6d2;
+    border: 3px solid #d97ca8;
+    border-radius: 12px;
+
+    color: #4a2140;
+    font-size: 18px;
+    font-weight: bold;
+
+    padding-left: 15px;
+    text-align: left;
+}
+
+QPushButton:hover {
+    background-color: #ffc7df;
+}
+
+QPushButton:pressed {
+    background-color: #e89cbc;
+}</string>
+    </property>
+    <property name="text">
+     <string>Brillo mágico                           30</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="Ataque3">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>790</y>
+      <width>321</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #f7b6d2;
+    border: 3px solid #d97ca8;
+    border-radius: 12px;
+
+    color: #4a2140;
+    font-size: 18px;
+    font-weight: bold;
+
+    padding-left: 15px;
+    text-align: left;
+}
+
+QPushButton:hover {
+    background-color: #ffc7df;
+}
+
+QPushButton:pressed {
+    background-color: #e89cbc;
+}</string>
+    </property>
+    <property name="text">
+     <string>Brillo mágico                           30</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="Ataque4">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>850</y>
+      <width>321</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #f7b6d2;
+    border: 3px solid #d97ca8;
+    border-radius: 12px;
+
+    color: #4a2140;
+    font-size: 18px;
+    font-weight: bold;
+
+    padding-left: 15px;
+    text-align: left;
+}
+
+QPushButton:hover {
+    background-color: #ffc7df;
+}
+
+QPushButton:pressed {
+    background-color: #e89cbc;
+}</string>
+    </property>
+    <property name="text">
+     <string>Brillo mágico                           30</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="CambiarPokemon_boton">
+    <property name="geometry">
+     <rect>
+      <x>364</x>
+      <y>692</y>
+      <width>141</width>
+      <height>181</height>
+     </rect>
+    </property>
+    <property name="autoFillBackground">
+     <bool>false</bool>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgba(120, 70, 255, 0.55);
+
+    border: 3px solid #b0b0b0;
+    border-radius: 18px;
+
+    color: white;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    padding: 12px;
+}
+
+QPushButton:hover {
+    background-color: rgba(150, 100, 255, 0.55);
+
+    border: 3px solid #d3a7ff;
+}
+
+QPushButton:pressed {
+    background-color: rgba(90, 40, 220, 0.8);
+
+    border: 3px solid #ffffff;
+}</string>
+    </property>
+    <property name="text">
+     <string>Cambiar 
+ Pokemon</string>
+    </property>
+   </widget>
+   <widget class="QTextBrowser" name="combatlog">
+    <property name="geometry">
+     <rect>
+      <x>540</x>
+      <y>670</y>
+      <width>741</width>
+      <height>231</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QTextEdit {
+    background-color: rgba(245, 235, 255, 230);
+
+    border: 3px solid rgb(120, 70, 255);
+    border-radius: 18px;
+
+    color: rgb(40, 20, 70);
+
+    font-size: 18px;
+    font-weight: bold;
+
+    padding: 10px;
+}
+
+/* Scrollbar verticale */
+QScrollBar:vertical {
+    background: transparent;
+    width: 16px;
+    margin: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background: rgb(140, 90, 255);
+    border-radius: 7px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: rgb(170, 120, 255);
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: transparent;
+}</string>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+    <property name="html">
+     <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'MS Shell Dlg 2'; font-size:18px; font-weight:600; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18px;&quot;&gt;Texto de prueba&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <zorder>background</zorder>
+   <zorder>Dummy</zorder>
+   <zorder>team1</zorder>
+   <zorder>team2</zorder>
+   <zorder>team3</zorder>
+   <zorder>team4</zorder>
+   <zorder>team5</zorder>
+   <zorder>team6</zorder>
+   <zorder>PokemonActivo</zorder>
+   <zorder>progressBar_2</zorder>
+   <zorder>hp_pokemonActivo</zorder>
+   <zorder>label_4</zorder>
+   <zorder>label_6</zorder>
+   <zorder>progressBar_3</zorder>
+   <zorder>hp_dummy</zorder>
+   <zorder>PokemonActivo_name</zorder>
+   <zorder>label_15</zorder>
+   <zorder>Dummy_name</zorder>
+   <zorder>label_17</zorder>
+   <zorder>Ataque1</zorder>
+   <zorder>Ataque2</zorder>
+   <zorder>Ataque3</zorder>
+   <zorder>Ataque4</zorder>
+   <zorder>CambiarPokemon_boton</zorder>
+   <zorder>combatlog</zorder>
+   <zorder>hpBar_pok5</zorder>
+   <zorder>hpBar_pok6</zorder>
+   <zorder>hpBar_pok4</zorder>
+   <zorder>hpBar_pok3</zorder>
+   <zorder>hpBar_pok2</zorder>
+   <zorder>hpBar_pok1</zorder>
+   <zorder>hp_pokemon1</zorder>
+   <zorder>hp_pokemon2</zorder>
+   <zorder>hp_pokemon3</zorder>
+   <zorder>hp_pokemon4</zorder>
+   <zorder>hp_pokemon5</zorder>
+   <zorder>hp_pokemon6</zorder>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

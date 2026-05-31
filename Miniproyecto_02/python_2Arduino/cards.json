@@ -1,0 +1,253 @@
+[
+  {
+    "name": "Gardevoir",
+    "type": "fairy",
+    "team": "fairy",
+    "max_hp": 120,
+    "image": "fig/ChangePokemon/pokemon/hada/gardevoir.png",
+    "attacks": [
+      { "name": "Brillo Mágico", "damage": 30 },
+      { "name": "Fuerza Lunar", "damage": 45 },
+      { "name": "Psíquico", "damage": 40 },
+      { "name": "Paz Mental", "damage": 25 }
+    ]
+  },
+
+  {
+    "name": "Clefable",
+    "type": "fairy",
+    "team": "fairy",
+    "max_hp": 125,
+    "image": "fig/ChangePokemon/pokemon/hada/clefable.png",
+    "attacks": [
+      { "name": "Poder Lunar", "damage": 40 },
+      { "name": "Doble Bofetón", "damage": 25 },
+      { "name": "Rayo", "damage": 35 },
+      { "name": "Metrónomo", "damage": 45 }
+    ]
+  },
+
+  {
+    "name": "Togekiss",
+    "type": "fairy",
+    "team": "fairy",
+    "max_hp": 115,
+    "image": "fig/ChangePokemon/pokemon/hada/togekiss.png",
+    "attacks": [
+      { "name": "Viento Feérico", "damage": 35 },
+      { "name": "Encanto", "damage": 25 },
+      { "name": "Esfera Aural", "damage": 40 },
+      { "name": "Tajo Aéreo", "damage": 45 }
+    ]
+  },
+
+  {
+    "name": "Granbull",
+    "type": "fairy",
+    "team": "fairy",
+    "max_hp": 135,
+    "image": "fig/ChangePokemon/pokemon/hada/granbull.png",
+    "attacks": [
+      { "name": "Colmillo Feérico", "damage": 35 },
+      { "name": "Placaje Fuerte", "damage": 40 },
+      { "name": "Triturar", "damage": 45 },
+      { "name": "Carantoña", "damage": 50 }
+    ]
+  },
+
+  {
+    "name": "Tinkaton",
+    "type": "fairy",
+    "team": "fairy",
+    "max_hp": 140,
+    "image": "fig/ChangePokemon/pokemon/hada/tinkaton.png",
+    "attacks": [
+      { "name": "Martillo Gigatón", "damage": 55 },
+      { "name": "Martillo Colosal", "damage": 40 },
+      { "name": "Desarme", "damage": 35 },
+      { "name": "Carantoña", "damage": 45 }
+    ]
+  },
+
+  {
+    "name": "Sylveon",
+    "type": "fairy",
+    "team": "fairy",
+    "max_hp": 130,
+    "image": "fig/ChangePokemon/pokemon/hada/sylveon.png",
+    "attacks": [
+      { "name": "Voz Cautivadora", "damage": 30 },
+      { "name": "Beso Drenaje", "damage": 35 },
+      { "name": "Hipervoz", "damage": 45 },
+      { "name": "Poder Oculto", "damage": 40 }
+    ]
+  },
+
+  {
+    "name": "Gallade",
+    "type": "fight",
+    "team": "fight",
+    "max_hp": 125,
+    "image": "fig/ChangePokemon/pokemon/lucha/Gallade.png",
+    "attacks": [
+      { "name": "Corte Psíquico", "damage": 35 },
+      { "name": "A Bocajarro", "damage": 45 },
+      { "name": "Hoja Aguda", "damage": 40 },
+      { "name": "Puño Drenaje", "damage": 35 }
+    ]
+  },
+
+  {
+    "name": "Conkeldurr",
+    "type": "fight",
+    "team": "fight",
+    "max_hp": 150,
+    "image": "fig/ChangePokemon/pokemon/lucha/Conkeldurr.png",
+    "attacks": [
+      { "name": "Puño Drenaje", "damage": 40 },
+      { "name": "Demolición", "damage": 50 },
+      { "name": "Ultrapuño", "damage": 35 },
+      { "name": "Roca Afilada", "damage": 45 }
+    ]
+  },
+
+  {
+    "name": "Breloom",
+    "type": "fight",
+    "team": "fight",
+    "max_hp": 115,
+    "image": "fig/ChangePokemon/pokemon/lucha/Breloom.png",
+    "attacks": [
+      { "name": "Puño Bala", "damage": 30 },
+      { "name": "Patada Baja", "damage": 40 },
+      { "name": "Semilladora", "damage": 35 },
+      { "name": "Espora", "damage": 25 }
+    ]
+  },
+
+  {
+    "name": "Heracross",
+    "type": "fight",
+    "team": "fight",
+    "max_hp": 130,
+    "image": "fig/ChangePokemon/pokemon/lucha/Heracross.png",
+    "attacks": [
+      { "name": "Megacuerno", "damage": 45 },
+      { "name": "A Bocajarro", "damage": 50 },
+      { "name": "Tajo Cruzado", "damage": 40 },
+      { "name": "Avalancha", "damage": 35 }
+    ]
+  },
+
+  {
+    "name": "Lucario",
+    "type": "fight",
+    "team": "fight",
+    "max_hp": 130,
+    "image": "fig/ChangePokemon/pokemon/lucha/Lucario.png",
+    "attacks": [
+      { "name": "Esfera Aural", "damage": 40 },
+      { "name": "Puño Incremento", "damage": 35 },
+      { "name": "Velocidad Extrema", "damage": 30 },
+      { "name": "Puño Bala", "damage": 40 }
+    ]
+  },
+
+  {
+    "name": "Infernape",
+    "type": "fight",
+    "team": "fight",
+    "max_hp": 125,
+    "image": "fig/ChangePokemon/pokemon/lucha/Infernape.png",
+    "attacks": [
+      { "name": "Puño Fuego", "damage": 40 },
+      { "name": "Patada Ígnea", "damage": 45 },
+      { "name": "Nitrocarga", "damage": 35 },
+      { "name": "Ultrapuño", "damage": 30 }
+    ]
+  },
+
+  {
+    "name": "Ferrothorn",
+    "type": "steel",
+    "team": "steel",
+    "max_hp": 145,
+    "image": "fig/ChangePokemon/pokemon/acero/ferrothorn.png",
+    "attacks": [
+      { "name": "Latigazo", "damage": 35 },
+      { "name": "Cabeza de Hierro", "damage": 45 },
+      { "name": "Giro Bola", "damage": 40 },
+      { "name": "Drenadoras", "damage": 25 }
+    ]
+  },
+
+  {
+    "name": "Scizor",
+    "type": "steel",
+    "team": "steel",
+    "max_hp": 130,
+    "image": "fig/ChangePokemon/pokemon/acero/scizor.png",
+    "attacks": [
+      { "name": "Puño Bala", "damage": 40 },
+      { "name": "Tijera X", "damage": 45 },
+      { "name": "Doble Golpe", "damage": 35 },
+      { "name": "Ala de Acero", "damage": 30 }
+    ]
+  },
+
+  {
+    "name": "Empoleon",
+    "type": "steel",
+    "team": "steel",
+    "max_hp": 135,
+    "image": "fig/ChangePokemon/pokemon/acero/empoleon.png",
+    "attacks": [
+      { "name": "Hidrobomba", "damage": 45 },
+      { "name": "Pico Taladro", "damage": 35 },
+      { "name": "Surf", "damage": 40 },
+      { "name": "Cabeza de Hierro", "damage": 45 }
+    ]
+  },
+
+  {
+    "name": "Mawile",
+    "type": "steel",
+    "team": "steel",
+    "max_hp": 125,
+    "image": "fig/ChangePokemon/pokemon/acero/mawile.png",
+    "attacks": [
+      { "name": "Garra Metal", "damage": 30 },
+      { "name": "Cabeza de Hierro", "damage": 40 },
+      { "name": "Triturar", "damage": 45 },
+      { "name": "Carantoña", "damage": 40 }
+    ]
+  },
+
+  {
+    "name": "Metagross",
+    "type": "steel",
+    "team": "steel",
+    "max_hp": 150,
+    "image": "fig/ChangePokemon/pokemon/acero/metagross.png",
+    "attacks": [
+      { "name": "Puño Meteoro", "damage": 45 },
+      { "name": "Cabeza Zen", "damage": 40 },
+      { "name": "Terremoto", "damage": 50 },
+      { "name": "Puño Bala", "damage": 35 }
+    ]
+  },
+
+  {
+    "name": "Lucario",
+    "type": "steel",
+    "team": "steel",
+    "max_hp": 130,
+    "image": "fig/ChangePokemon/pokemon/acero/lucario.png",
+    "attacks": [
+      { "name": "Esfera Aural", "damage": 40 },
+      { "name": "Puño Bala", "damage": 35 },
+      { "name": "Cabeza de Hierro", "damage": 45 },
+      { "name": "Velocidad Extrema", "damage": 30 }
+    ]
+  }
+]
